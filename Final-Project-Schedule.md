@@ -17,9 +17,11 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Dan              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:       | Dan              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Dan              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :red_circle:       | TBD              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :red_circle:       | TBD              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :red_circle:       | TBD              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |%  
+| Sprint 1     | ❌   | Steve              | [IR Transmitter and Receiver Hardware Schematics](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/3) |
+| Sprint 1     | ❌        | Aditya              | [Get Buildroot setup on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/2) |
+| Sprint 1     | :x:                | Steve              | [Acquire all hardware components](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/5) |
+| Sprint 1     | ❌        | Aditya              | [Morse code loopback implementation without modulation](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/7) |
+| Sprint 2     | ❌        | Aditya              | [Morse code transmission with 38kHz modulation](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/4) |
+| Sprint 2     | ❌       | Steve              | [Setup transmit and receive as daemons](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/10) |%  
+| Sprint 3     | ❌        | TBD              | [Integration with 2 different RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/8) |
+| Sprint 3     | ❌       | TBD              | [Stress test: send lots of data across IR link between two RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/9) |%
