@@ -39,7 +39,8 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+Aditya Pande - Responsible for build setup and embedded firmware
+Stephen Cool - Responsible for hardware design and embedded firmware
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.% 
