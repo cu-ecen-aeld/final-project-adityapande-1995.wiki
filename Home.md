@@ -17,33 +17,23 @@ TBD: Mention hardware platform you plan to use.  Include additional detail about
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
 # Open Source Projects Used
--Aditya
-pigio
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+We plan to use the [pigpio](http://abyz.me.uk/rpi/pigpio/) library in C to interact with GPIO pins and the hardware.
 
 # Previously Discussed Content
-Aditya
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+We plan to use the circular buffer implementation and modify it for our project. The lectures on making daemons and threads will be used as well.
 
 # New Content
-Aditya
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+We will be using the concepts of different timers and interrupts which were discussed in lectures but only partially implemented in assignments.
+
+Among topics not covered in the class yet, we'll be developing a custom physical protocol (packet acknowledgement, handling data corruption) to transfer data between 2 Raspberry Pis.
 
 # Shared Material
 N/A
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
--Aditya
--Use Steve's Buildroot
--Use Aditya's Code Repo
-TBD: Modify the content below:
+Buildroot repository will be hosted at [https://github.com/cu-ecen-5013/final-project-stevecool2020](https://github.com/cu-ecen-5013/final-project-stevecool2020)
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Application code will be hosted at [https://github.com/cu-ecen-5013/final-project-adityapande-1995](https://github.com/cu-ecen-5013/final-project-adityapande-1995)
 
 # Group Overview
 -Steve
