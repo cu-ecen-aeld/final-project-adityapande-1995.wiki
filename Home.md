@@ -44,5 +44,4 @@ __Aditya Pande__ - Responsible for build setup and embedded firmware
 __Stephen Cool__ - Responsible for hardware design and embedded firmware
 
 # Schedule Page
--Aditya
-TBD: Include link to shared schedule wiki page below.% 
+The project schedule is available at : [https://github.com/cu-ecen-5013/final-project-adityapande-1995/wiki/Final-Project-Schedule](https://github.com/cu-ecen-5013/final-project-adityapande-1995/wiki/Final-Project-Schedule) where we track issues to be discussed in each weekly sprint.
