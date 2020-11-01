@@ -37,8 +37,6 @@ Application code will be hosted at [https://github.com/cu-ecen-5013/final-projec
 TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
--Steve
-
 __Aditya Pande__ - Responsible for build setup and embedded firmware
 
 __Stephen Cool__ - Responsible for hardware design and embedded firmware
