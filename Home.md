@@ -1,17 +1,15 @@
 # Overview
--Steve
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+For the final project, we will be creating an infrared (IR) data transmission link between two seperate Raspberry Pi's. We will run a transmitter and a seperate receiver application that will send, receive, and save data. The setup will consist of a single transmitter and a single receiver using IR LED's. 
+
+In order to transmit data, the IR emitter needs to modulate a digital signal at approximately 38 kHz. To accomplish this, we will use the Raspberry Pi's Pulse Width Modulator (PWM) hardware. We will also implement a data protocol similar to Morse Code that uses specific timing on high and low transitions to identify logic 0's and 1's.
+
+The receiver will decode the resulting bits by listening for edge transitions and running a hardware timer to identify logic 1's and 0's.
 
 # Target Build System
--Steve
-We plan to use Buildroot.
+We plan to use Buildroot v2020.02.x to deploy to Raspberry Pi 4.
 
 # Hardware Platform
--Steve
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Our project plans to support Raspberry Pi 4 hardware utilizing an SD card to load the Linux build image. In addition to the Linux build image, we will also sideload with our final project package. This is all based off our Assignment 5 repository (LINK)
 
 # Open Source Projects Used
 We plan to use the [pigpio](http://abyz.me.uk/rpi/pigpio/) library in C to interact with GPIO pins and the hardware.
@@ -33,9 +31,6 @@ Buildroot repository will be hosted at [https://github.com/cu-ecen-5013/final-pr
 Application code will be hosted at [https://github.com/cu-ecen-5013/final-project-adityapande-1995](https://github.com/cu-ecen-5013/final-project-adityapande-1995)
 
 # Group Overview
--Steve
-TBD: Fill in this section for group projects, delete it for individual projects
-
 ## Team project members:
 __Aditya Pande__ - Responsible for build setup and embedded firmware
 
