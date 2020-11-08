@@ -17,7 +17,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | ❌   | Steve              | [IR Transmitter and Receiver Hardware Schematics](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/3) |
+| Sprint 1     | :heavy_check_mark:   | Steve              | [IR Transmitter and Receiver Hardware Schematics](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/3) |
 | Sprint 1     | ❌        | Aditya              | [Get Buildroot setup on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/2) |
 | Sprint 1     | :x:                | Steve              | [Acquire all hardware components](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/5) |
 | Sprint 1     | ❌        | Aditya              | [Morse code loopback implementation without modulation](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/7) |
