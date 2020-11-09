@@ -5,10 +5,10 @@ In order to transmit data, the IR emitter needs to modulate a digital signal at 
 
 The receiver will decode the resulting bits by listening for edge transitions and running a hardware timer to identify logic 1's and 0's.
 
+[[block_diagram.png]]
+
 ### Initial implementation
 The first implementation (sprint 1) involved a loopback implementation without the LEDs and included a clock wire as well with the data wire. This implementation worked well for a clock frequency of maximum 20 Hz. We'll be shifting away from the clock based model to a edge detection model, which will simplify code as well as increase transmission speeds.
-
-[[block_diagram.png]]
 
 # Target Build System
 We plan to use Buildroot v2020.02.x to deploy to Raspberry Pi 4.
