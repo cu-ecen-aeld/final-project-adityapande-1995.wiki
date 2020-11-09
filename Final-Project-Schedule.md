@@ -20,8 +20,7 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:   | Steve              | [IR Transmitter and Receiver Hardware Schematics](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/3) |
 | Sprint 1     | :heavy_check_mark:       | Aditya              | [Get Buildroot setup on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/2) |
 | Sprint 2     | :heavy_plus_sign:                | Steve              | [Acquire all hardware components](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/5) |
-| Sprint 1     | :red_circle:       | Aditya              | [Simple loopback implementation of morse code data sending](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/13) |
-| Sprint 1     | :heavy_check_mark:       | Aditya              | [Get Buildroot setup on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/2) |
+| Sprint 1     | :heavy_check_mark:       | Aditya              | [Simple loopback implementation of morse code data sending](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/13) |
 | Sprint 2     | ❌        | Aditya              | [Morse code transmission with 38kHz modulation](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/4) |
 | Sprint 2     | ❌       | Steve              | [Verify IR Transmit and Receive on O-scope](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/10) |%  
 | Sprint 3     | ❌        | TBD              | [Integration with 2 different RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/8) |
