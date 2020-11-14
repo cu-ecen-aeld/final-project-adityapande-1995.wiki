@@ -25,6 +25,6 @@ Please use these status icons for the status column:
 | Sprint 2     | ❌        | Aditya              | [Porting pigpio and morse-send to buildroot ](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/11) |
 | Sprint 2     | :red_circle:      | Aditya              | [Morse code transmission with 38kHz modulation](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/4) |
 | Sprint 2     | ❌       | Steve              | [Verify IR Transmit and Receive on O-scope](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/10) |%  
-| Sprint 2     | ❌       | Steve              | [Get Buildroot working on RPi 4B](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/14) |%  
+| Sprint 2     | :heavy_plus_sign:      | Steve              | [Get Buildroot working on RPi 4B](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/14) |%  
 | Sprint 3     | ❌        | TBD              | [Integration with 2 different RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/8) |
 | Sprint 3     | ❌       | TBD              | [Stress test: send lots of data across IR link between two RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/9) |%
