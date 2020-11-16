@@ -14,7 +14,7 @@ The first implementation (sprint 1) involved a loopback implementation without t
 We plan to use Buildroot v2020.02.x to deploy to [Raspberry Pi 4 and Raspberry Pi 3B](https://github.com/cu-ecen-5013/final-project-stevecool2020/branches/all)
 
 # Hardware Platform
-Our project plans to support Raspberry Pi 4 hardware utilizing an SD card to load the Linux build image. In addition to the Linux build image, we will also sideload with our final project package. This is all based off our Assignment 5 repository.
+Our project plans to support Raspberry Pi 4 and Raspberry Pi 3B hardware utilizing an SD card to load custom buildroot Linux image. In addition to the Linux buildroot image, we will also sideload with our final project package as aesd-assignments package. This is all based off our Assignment 5 buildroot repository.
 
 ## Hardware Schematic
 Transmitter circuitry is on the left, receiver on the right
