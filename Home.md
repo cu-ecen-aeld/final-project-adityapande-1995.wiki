@@ -11,7 +11,7 @@ The receiver will decode the resulting bits by listening for edge transitions an
 The first implementation (sprint 1) involved a loopback implementation without the LEDs and included a clock wire as well with the data wire. This implementation worked well for a clock frequency of maximum 20 Hz. We'll be shifting away from the clock based model to a edge detection model, which will simplify code as well as increase transmission speeds.
 
 # Target Build System
-We plan to use Buildroot v2020.02.x to deploy to Raspberry Pi 4 and Raspberry Pi 3B [here](https://github.com/cu-ecen-5013/final-project-stevecool2020)
+We plan to use Buildroot v2020.02.x to deploy to [Raspberry Pi 4 and Raspberry Pi 3B](https://github.com/cu-ecen-5013/final-project-stevecool2020/branches/all)
 
 # Hardware Platform
 Our project plans to support Raspberry Pi 4 hardware utilizing an SD card to load the Linux build image. In addition to the Linux build image, we will also sideload with our final project package. This is all based off our Assignment 5 repository.
