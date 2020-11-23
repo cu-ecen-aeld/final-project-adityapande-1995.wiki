@@ -23,11 +23,12 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:       | Aditya              | [Increase transmission clock speed from 20Hz](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/12) |
 | Sprint 2     | :heavy_check_mark:       | Aditya              | [Added Software PWM support to morse-send](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/15) |
 | Sprint 2     | :heavy_check_mark:      | Aditya              | [Porting pigpio and morse-send to buildroot ](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/11) |
-| Sprint 2     | :heavy_check_mark:      | Steve              | [Get Buildroot working on RPi 4B](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/14) |%  
-| Sprint 2     | :heavy_check_mark:      | Steve              | [Acquire all hardware components and build](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/5) |% 
-| Sprint 2     | :heavy_check_mark:      | Steve              | [pigpio buildroot package ported and 38kHz PWM output](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/17) |%   
-| Sprint 3     | :heavy_check_mark:        | Steve              | [Verify IR Transmit and Receive on O-scope](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/10) |% 
+| Sprint 2     | :heavy_check_mark:      | Steve              | [Get Buildroot working on RPi 4B](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/14) |  
+| Sprint 2     | :heavy_check_mark:      | Steve              | [Acquire all hardware components and build](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/5) | 
+| Sprint 2     | :heavy_check_mark:      | Steve              | [pigpio buildroot package ported and 38kHz PWM output](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/17) |   
+| Sprint 3     | :heavy_check_mark:        | Steve              | [Verify IR Transmit and Receive on O-scope](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/10) |
 | Sprint 3     | :heavy_check_mark:        | Steve              | [File Transfer](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/8) |
+| Sprint 3     | :heavy_check_mark:        | Steve              | [Send small amount of data over IR link](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/19) |
 | Sprint 3     | :heavy_check_mark:      | Aditya              | [Assemble circuit for sending and receiving using IR](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/18) | 
 | Sprint 3     | :heavy_check_mark:      | Aditya              | [Morse code transmission with 38kHz modulation -- loopback](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/4) | 
 | Sprint 4     |    ❌    | Aditya              | [Transmission implementation with modulation on 2 different raspberry pi(s)](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/21) | 
