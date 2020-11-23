@@ -31,5 +31,4 @@ Please use these status icons for the status column:
 | Sprint 3     | :heavy_check_mark:      | Aditya              | [Assemble circuit for sending and receiving using IR](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/18) | 
 | Sprint 3     | :heavy_check_mark:      | Aditya              | [Morse code transmission with 38kHz modulation -- loopback](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/4) | 
 | Sprint 4     |    ❌    | Aditya              | [Transmission implementation with modulation on 2 different raspberry pi(s)](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/21) | 
-| Sprint 4     | ❌        | TBD              | [Integration with 2 different RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/8) |
-| Sprint 3     | ❌       | TBD              | [Stress test: send lots of data across IR link between two RPis](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/9) |%
+| Sprint 4     |   :heavy_plus_sign:      | Steve              | [Send large file (1kB) over IR link and verify](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/20) |
