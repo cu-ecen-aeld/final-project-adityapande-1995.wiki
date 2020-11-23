@@ -32,4 +32,4 @@ Please use these status icons for the status column:
 | Sprint 3     | :heavy_check_mark:      | Aditya              | [Morse code transmission with 38kHz modulation -- loopback](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/4) | 
 | Sprint 4     |    ❌    | Aditya              | [Transmission implementation with modulation on 2 different raspberry pi(s)](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/21) | 
 | Sprint 4     |   :heavy_plus_sign:      | Steve              | [Send large file (1kB) over IR link and verify](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/20) |
-| Sprint 4     |   ❌      | Steve              | [pdate Schematic to 3V3 rail on receiver ](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/22) |
+| Sprint 4     |   ❌      | Steve              | [Update Schematic to 3V3 rail on receiver ](https://github.com/cu-ecen-5013/final-project-adityapande-1995/issues/22) |
