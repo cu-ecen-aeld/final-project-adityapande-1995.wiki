@@ -1,24 +1,23 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Stephen Cool's contribution to the AESD Final Project "Infrared Data Transmission"
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Explanation of IR circuitry
+* Explanation of code implementation
+* Show file transmission
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Using the pipgio library
+* Getting buildroot setup for Raspberry Pi 4
+* SSH'ing into Raspberry Pi 4
+* Debugging on target hardware
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
-
+* Getting buildroot configured for Raspberry Pi 4
+* Learning about buildroot's configuration process
