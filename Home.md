@@ -10,9 +10,11 @@ The receiver will decode the resulting Morse Code / bits by listening for edge t
 ### Block Diagram
 #### Two Raspberry Pi's Transmission - Morse Code
 The configuration below will be used to show Morse Code transmission with a single transmitting Raspberry Pi and a single receiving Raspberry Pi.
+
 [[block_diagram.png]]
 #### Loopback Transmission - File Transfer
 The configuration below will be used to show file transfer loopback transmission with a single Raspberry Pi.
+
 [[loopback.png]]
 
 ### Initial implementation
