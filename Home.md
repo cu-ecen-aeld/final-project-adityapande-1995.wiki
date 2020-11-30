@@ -1,3 +1,5 @@
+# Infrared Data Transmission
+
 # Overview
 For the final project, we will be creating an infrared (IR) data transmission link on the Raspberry Pi 3 and 4. We will run a transmitter and a seperate receiver application that will send, receive, and save data. The setup will consist of a single transmitter and a single receiver using IR LED's and supporting circuitry. In one implementation, we will show transmission between two different Raspberry Pi's and in another a loopback implementation on a single Raspberry Pi.
 
