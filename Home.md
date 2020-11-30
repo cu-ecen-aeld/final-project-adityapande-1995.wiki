@@ -20,6 +20,8 @@ The configuration below will be used to show file transfer loopback transmission
 ### Initial implementation
 The first implementation (sprint 1) involved a loopback implementation without the LEDs and included a clock wire as well with the data wire. This implementation worked well for a clock frequency of maximum 20 Hz. We'll be shifting away from the clock based model to a edge detection model, which will simplify code as well as increase transmission speeds.
 
+We removed the clock based transmission and implemented a interrupt callback based transmission later. This turned out to be more reliable and worked better at higher speeds of transmission. Finally we included the PWM as well for transmission using an IR LED.
+
 # Target Build System
 We plan to use Buildroot v2020.02.x to deploy to [Raspberry Pi 4 and Raspberry Pi 3B](https://github.com/cu-ecen-5013/final-project-stevecool2020/branches/all)
 
