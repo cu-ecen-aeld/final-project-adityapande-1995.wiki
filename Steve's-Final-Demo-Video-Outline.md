@@ -7,8 +7,9 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 * Demonstration on Raspberry Pi 4
+* Setup of buildroot for Raspberry Pi 4
 * Explanation of IR circuitry
-* Explanation of code implementation
+* Explanation of file transfer code implementation
 * Show file transmission
 
 ## Challenges
