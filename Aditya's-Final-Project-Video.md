@@ -8,7 +8,7 @@ See <TODO: insert link to video>
 The video demonstrates:
 * Hardware setup explanation with 2 Raspberry Pis
 * Demo of transmission of text using morse code in loopback as well as between 2 pis
-* Cleanup and reset
+* Cleanup and reset, hardware in action
 
 ## Challenges
 My most difficult challenge when implementing this project were:
