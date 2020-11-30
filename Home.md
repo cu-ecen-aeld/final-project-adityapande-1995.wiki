@@ -35,7 +35,7 @@ Transmitter circuitry is on the left, receiver on the right
 We plan to use the [pigpio](http://abyz.me.uk/rpi/pigpio/) library in C to interact with GPIO pins and the hardware.
 
 # Previously Discussed Content
-We plan to use the circular buffer implementation and modify it for our project. The lectures on making daemons and threads will be used as well.
+Utilizing lectures on buildroot, specifically configuration and deployment.
 
 # New Content
 We will be using the concepts of different timers and interrupts which were discussed in lectures but only partially implemented in assignments.
