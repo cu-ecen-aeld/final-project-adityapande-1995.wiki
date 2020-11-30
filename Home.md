@@ -1,16 +1,18 @@
 # Infrared Data Transmission
 
 # Overview
-For the final project, we will be creating an infrared (IR) data transmission link on the Raspberry Pi 3 and 4. We will run a transmitter and a seperate receiver application that will send, receive, and save data. The setup will consist of a single transmitter and a single receiver using IR LED's and supporting circuitry. In one implementation, we will show transmission between two different Raspberry Pi's and in another a loopback implementation on a single Raspberry Pi.
+For the final project, we will be creating an infrared (IR) data transmission link on the Raspberry Pi 3 and 4. The setup will consist of a single transmitter and a single receiver using IR LED's and supporting circuitry. In one implementation, we will show Morse Code transmission between two different Raspberry Pi's. In another, we will show a file transfer in a loopback configuration on a single Raspberry Pi.
 
-In order to transmit data, the IR emitter needs to modulate a digital signal at approximately 38 kHz. To accomplish this, we will use the Raspberry Pi's Pulse Width Modulator (PWM) hardware. We will also implement data transfer applications to send Morse Code and transfer raw bytes that uses specific timing on high and low transitions to identify logic 0's and 1's.
+In order to transmit data, the IR emitter needs to modulate a digital signal at approximately 38 kHz. To accomplish this, we will use the Raspberry Pi's Pulse Width Modulator (PWM) hardware. We will also implement data transfer applications to send Morse Code and transfer raw bytes using specific timing on high and low transitions to identify logic 0's and 1's.
 
 The receiver will decode the resulting Morse Code / bits by listening for edge transitions and running a hardware timer to identify logic 1's and 0's.
 
 ### Block Diagram
-#### Two Raspberry Pi's Transmission
+#### Two Raspberry Pi's Transmission - Morse Code
+The configuration below will be used to show Morse Code transmission with a single transmitting Raspberry Pi and a single receiving Raspberry Pi.
 [[block_diagram.png]]
-#### Loopback Transmission
+#### Loopback Transmission - File Transfer
+The configuration below will be used to show file transfer loopback transmission with a single Raspberry Pi.
 [[loopback.png]]
 
 ### Initial implementation
