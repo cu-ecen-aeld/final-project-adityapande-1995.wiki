@@ -65,3 +65,6 @@ The project schedule is available [here](https://github.com/cu-ecen-5013/final-p
 [Steve's Demo Video](https://github.com/cu-ecen-5013/final-project-adityapande-1995/wiki/Steve's-Final-Demo-Video-Outline)
 
 [Aditya's Demo Video](https://github.com/cu-ecen-5013/final-project-adityapande-1995/wiki/Aditya's-Final-Project-Video)
+
+# Future Work
+* Fix application hanging due to pigpio library #23
