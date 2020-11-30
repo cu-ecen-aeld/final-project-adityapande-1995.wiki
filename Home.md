@@ -5,7 +5,7 @@ For the final project, we will be creating an infrared (IR) data transmission li
 
 In order to transmit data, the IR emitter needs to modulate a digital signal at approximately 38 kHz. To accomplish this, we will use the Raspberry Pi's Pulse Width Modulator (PWM) hardware. We will also implement data transfer applications to send Morse Code and transfer raw bytes using specific timing on high and low transitions to identify logic 0's and 1's.
 
-The receiver will decode the resulting Morse Code / bits by listening for edge transitions and running a hardware timer to identify logic 1's and 0's.
+The receiver will decode the resulting Morse Code / bits by listening for edge transitions and referencing the system's clock to identify logic 1's and 0's.
 
 ### Block Diagram
 #### Two Raspberry Pi's Transmission - Morse Code
