@@ -54,3 +54,6 @@ __Stephen Cool__ - Responsible for hardware design and embedded firmware
 
 # Schedule Page
 The project schedule is available [here](https://github.com/cu-ecen-5013/final-project-adityapande-1995/wiki/Final-Project-Schedule).
+
+# Student Demo Videos
+[Steve's](https://github.com/cu-ecen-5013/final-project-adityapande-1995/wiki/Steve's-Final-Demo-Video-Outline)
