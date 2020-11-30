@@ -1,5 +1,5 @@
 # Overview
-For the final project, we will be creating an infrared (IR) data transmission link on the Raspberry Pi 3 and 4. We will run a transmitter and a seperate receiver application that will send, receive, and save data. The setup will consist of a single transmitter and a single receiver using IR LED's and supporting circuitry. In one implementation, we will show transmission between two different Raspberry Pi's and a loopback implementation on a single Raspberry Pi.
+For the final project, we will be creating an infrared (IR) data transmission link on the Raspberry Pi 3 and 4. We will run a transmitter and a seperate receiver application that will send, receive, and save data. The setup will consist of a single transmitter and a single receiver using IR LED's and supporting circuitry. In one implementation, we will show transmission between two different Raspberry Pi's and in another a loopback implementation on a single Raspberry Pi.
 
 In order to transmit data, the IR emitter needs to modulate a digital signal at approximately 38 kHz. To accomplish this, we will use the Raspberry Pi's Pulse Width Modulator (PWM) hardware. We will also implement data transfer applications to send Morse Code and transfer raw bytes that uses specific timing on high and low transitions to identify logic 0's and 1's.
 
