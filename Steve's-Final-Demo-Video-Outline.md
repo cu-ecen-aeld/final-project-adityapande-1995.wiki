@@ -21,7 +21,8 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* IR circuitry and implementation details (e.g. IR receivers are tuned to ~38 kHz center frequency
+* IR circuitry and implementation details (e.g. IR receivers are tuned to ~38 kHz center frequency)
+* Using Raspberry Pi's GPIO
 * Getting buildroot configured for Raspberry Pi 4
 * Learning about buildroot's configuration process
 * How to use external packages
