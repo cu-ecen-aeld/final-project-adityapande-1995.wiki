@@ -6,6 +6,7 @@ This page provide's an overview of Stephen Cool's contribution to the AESD Final
 See <TODO: insert link to video>
 
 The video demonstrates:
+* Demonstration on Raspberry Pi 4
 * Explanation of IR circuitry
 * Explanation of code implementation
 * Show file transmission
