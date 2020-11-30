@@ -12,7 +12,7 @@ The video demonstrates:
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Using the pipgio library
+* Using the pipgio library - discovered one major bug that caused the application to hang
 * Getting buildroot setup for Raspberry Pi 4
 * SSH'ing into Raspberry Pi 4
 * Debugging on target hardware
@@ -21,3 +21,4 @@ My most difficult challenge when implementing this project were:
 The most important topics I learned from this project were:
 * Getting buildroot configured for Raspberry Pi 4
 * Learning about buildroot's configuration process
+* How to use external packages
