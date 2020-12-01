@@ -3,7 +3,7 @@
 This page provide's an overview of Aditya Pande's contribution to the AESD Final Project "Data transfer using Morse code and Infrared LEDs"
 
 # Video Outline
-See <TODO: insert link to video>
+See [demo video](https://drive.google.com/file/d/12wRT1UxinSzWbujT71VoZr1Dhd90Cdnx/view?usp=sharing)
 
 The video demonstrates:
 * Hardware setup explanation with 2 Raspberry Pis
