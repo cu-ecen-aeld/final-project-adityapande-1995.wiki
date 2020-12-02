@@ -3,7 +3,7 @@
 This page provide's an overview of Stephen Cool's contribution to the AESD Final Project "Infrared Data Transmission"
 
 # Video Outline
-See <TODO: insert link to video>
+See [demo video here](https://drive.google.com/file/d/1qDJwPHBL-KHFE7QIRVy555QFCknm-sIY/view?usp=sharing)
 
 The video demonstrates:
 * Demonstration on Raspberry Pi 4
